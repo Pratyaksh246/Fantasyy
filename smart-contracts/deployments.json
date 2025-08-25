@@ -1,0 +1,11 @@
+{
+  "usdc": "0x23C71d1a85c9863dFfa8D13C6B7aD5dAE6A9c665",
+  "portfolioVault": "0x96413da6d5F981D5f3785054f17313d2C0Afc086",
+  "contestCommit": "0xDB5485aDB0AF55e763bd09B9df0C516141B34893",
+  "losersBasket": "0xCAa7412003b35fBf3953D3031bA9333bb98EBdaa",
+  "settlementRouter": "0x4C5d264f083660B9155A87221b861081F6b1ceeF",
+  "payoutEngine": "0x2B2b408300bFC83E1858935f82dD9Ec5C353F10c",
+  "deployer": "0x2963c5D38F64a24226197Fb4910FD9E9778aa5FB",
+  "network": "base-sepolia",
+  "chainId": "84532"
+}

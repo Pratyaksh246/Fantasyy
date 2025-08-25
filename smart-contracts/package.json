@@ -1,0 +1,37 @@
+{
+  "name": "fantasy-smart-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for on-chain fantasy football platform",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:local": "npx hardhat run scripts/deploy.ts --network localhost",
+    "deploy:testnet": "npx hardhat run scripts/deploy.ts --network goerli",
+    "deploy:base-sepolia": "npx hardhat run scripts/deploy.ts --network baseSepolia",
+    "deploy:base": "npx hardhat run scripts/deploy.ts --network base",
+    "deploy:mainnet": "npx hardhat run scripts/deploy.ts --network mainnet",
+    "verify:base-sepolia": "npx hardhat verify --network baseSepolia",
+    "node": "npx hardhat node",
+    "console": "npx hardhat console",
+    "lint": "solhint contracts/**/*.sol",
+    "coverage": "npx hardhat coverage",
+    "size": "npx hardhat size-contracts",
+    "gas-report": "REPORT_GAS=true npx hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@openzeppelin/contracts-upgradeable": "^5.4.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "@typechain/hardhat": "^9.1.0",
+    "hardhat": "^2.19.4",
+    "hardhat-contract-sizer": "^2.10.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solhint": "^4.0.0",
+    "solidity-coverage": "^0.8.5",
+    "typechain": "^8.3.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
